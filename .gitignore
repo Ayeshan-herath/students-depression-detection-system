@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+artifacts/
+
+# Local data and archives (download the source dataset separately).
+/Student Depression Detection Dataset/
+*.zip
+.env
+.env.*
+
+# This repository snapshot ends at Milestone 3.
+/src/tuning.py
+/notebooks/04_model_tuning.ipynb
