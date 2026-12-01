@@ -1,0 +1,23 @@
+{
+  "model": "Milestone 3 balanced random forest (compatible refit)",
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.5",
+  "features": [
+    "Age",
+    "Current_semester",
+    "CGPA",
+    "Cost_without_study",
+    "Gender",
+    "Family_background",
+    "Relationship_status",
+    "Marital_status",
+    "Living_style",
+    "friend_circle",
+    "Home_division"
+  ],
+  "train_records": 3571,
+  "random_state": 42,
+  "test_evaluated": false,
+  "include_health": false,
+  "dataset_sha256": "563cf3a1890312822244bd4a6f12c2d78318cb7036e063b3d0c97a358c690556"
+}

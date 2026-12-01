@@ -1,0 +1,83 @@
+{
+  "selected_model": "Random forest (balanced)",
+  "selection_rule": "Highest mean training CV F1; ties by mean average precision, then model name",
+  "validation": "5-fold shuffled stratified CV within training set",
+  "positive_class": "Yes=1",
+  "include_health": false,
+  "random_state": 42,
+  "test_size": 0.2,
+  "threshold_policy": "Use estimator default predict; no threshold tuning",
+  "train_records": 3571,
+  "test_records": 893,
+  "input_features": [
+    "Age",
+    "Current_semester",
+    "CGPA",
+    "Cost_without_study",
+    "Gender",
+    "Family_background",
+    "Relationship_status",
+    "Marital_status",
+    "Living_style",
+    "friend_circle",
+    "Home_division"
+  ],
+  "dataset_sha256": "563cf3a1890312822244bd4a6f12c2d78318cb7036e063b3d0c97a358c690556",
+  "test_metrics": {
+    "f1": 0.5125448028673835,
+    "precision": 0.449685534591195,
+    "recall": 0.5958333333333333,
+    "accuracy": 0.6954087346024636,
+    "average_precision": 0.47359561105842596,
+    "roc_auc": 0.7271216181725371
+  },
+  "confusion_matrix": [
+    [
+      478,
+      175
+    ],
+    [
+      97,
+      143
+    ]
+  ],
+  "classification_report": {
+    "No": {
+      "precision": 0.831304347826087,
+      "recall": 0.7320061255742726,
+      "f1-score": 0.7785016286644951,
+      "support": 653.0
+    },
+    "Yes": {
+      "precision": 0.449685534591195,
+      "recall": 0.5958333333333333,
+      "f1-score": 0.5125448028673835,
+      "support": 240.0
+    },
+    "accuracy": 0.6954087346024636,
+    "macro avg": {
+      "precision": 0.6404949412086409,
+      "recall": 0.663919729453803,
+      "f1-score": 0.6455232157659393,
+      "support": 893.0
+    },
+    "weighted avg": {
+      "precision": 0.7287416208648618,
+      "recall": 0.6954087346024636,
+      "f1-score": 0.7070238703315648,
+      "support": 893.0
+    }
+  },
+  "versions": {
+    "python": "3.13.9",
+    "sklearn": "1.7.2",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "joblib": "1.5.2"
+  },
+  "limitations": [
+    "Full dataset was explored in EDA before splitting.",
+    "Health_condition excluded pending definition and leakage review.",
+    "Internal comparison only; labels and collection method unverified."
+  ]
+}

@@ -1,0 +1,894 @@
+source_row,Age,Current_semester,CGPA,Cost_without_study,Gender,Family_background,Relationship_status,Marital_status,Living_style,friend_circle,Home_division
+4305,24,5,3.76,11164,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+4310,20,7,3.0,18981,Female,Middle class,In a Relationship,Married,Bachelor,Yes,Sylhet
+477,21,3,3.89,18488,Female,Middle class,In a Relationship,Unmarried,Family,No,Dhaka
+1060,20,2,3.8,6939,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+4304,23,7,3.0,15862,Male,Middle class,Single,Unmarried,Bachelor,No,Chittagong
+849,22,3,4.0,18064,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+1732,25,4,3.36,6000,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+1070,24,7,3.0,3155,Female,Lower Middle class,Single,Married,Bachelor,Yes,Dhaka
+2065,22,0,2.41,7900,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+4208,23,8,3.89,30000,Female,Rich class,In a Relationship,Unmarried,Family,No,Dhaka
+1251,23,4,2.89,16769,Female,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+3793,23,5,3.25,14806,Female,Middle class,In a Relationship,Unmarried,Family,No,Barisal
+3324,25,11,3.88,4600,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+2633,21,5,3.43,7700,Female,Rich class,In a Relationship,Married,Family,Yes,Khulna
+2110,23,6,3.31,6500,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+34,18,7,3.82,8463,Female,Lower Middle class,Single,Married,Family,Yes,Dhaka
+3211,25,6,3.34,8400,Male,Middle class,Single,Unmarried,Bachelor,Yes,Chittagong
+71,18,1,3.6,16920,Male,Middle class,Single,Unmarried,Family,Yes,Chittagong
+2551,26,10,3.85,11589,Female,Rich class,In a Relationship,Married,Family,Yes,Dhaka
+898,23,7,2.8,11803,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+3250,23,5,2.93,16000,Male,Lower Middle class,Complicated,Unmarried,Family,Yes,Khulna
+2394,22,9,3.8,7609,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Sylhet
+3499,25,7,3.29,5900,Female,Lower Middle class,Single,Married,Family,Yes,Dhaka
+4003,21,1,3.2,16226,Male,Middle class,Single,Unmarried,Family,Yes,Chittagong
+1756,25,8,3.01,3000,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+55,25,6,2.9,21378,Female,Rich class,In a Relationship,Married,Family,Yes,Dhaka
+2741,23,7,3.01,8200,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+1725,21,4,3.29,4400,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3412,22,5,3.59,23000,Female,Rich class,Single,Unmarried,Family,Yes,Dhaka
+2454,25,8,3.3,6700,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+2295,23,7,3.89,8000,Female,Lower Middle class,Single,Unmarried,Bachelor,No,Rangpur
+3226,25,7,3.1,6800,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+796,24,10,3.5,11674,Male,Middle class,Single,Unmarried,Family,Yes,Rangpur
+1411,25,7,3.89,4900,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+2900,23,8,3.33,7000,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+1559,21,2,3.43,2550,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1510,20,3,3.14,2500,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+123,21,5,3.47,11229,Male,Middle class,Single,Unmarried,Bachelor,No,Dhaka
+3672,20,5,3.4,11280,Female,Middle class,Single,Separated,Family,Yes,Dhaka
+4049,21,8,3.92,18631,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Dhaka
+2402,22,6,2.68,6082,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Sylhet
+3307,25,7,3.87,10000,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+2686,23,2,3.85,4300,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+1578,21,4,3.62,3500,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+612,25,6,3.67,12037,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+2906,23,5,3.47,8700,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+2175,23,8,3.53,11600,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+502,22,3,3.88,29027,Female,Rich class,Single,Married,Bachelor,Yes,Rajshahi
+3044,23,3,3.28,4900,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+1995,24,5,3.52,4800,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+590,22,3,3.89,23633,Female,Rich class,In a Relationship,Unmarried,Bachelor,Yes,Barisal
+3511,21,5,3.65,17000,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Dhaka
+4347,26,7,3.92,3995,Female,Lower Middle class,In a Relationship,Unmarried,Family,Yes,Rangpur
+1654,21,2,3.42,7900,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1595,21,2,3.79,4350,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1869,25,6,3.84,3460,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+3900,20,4,3.12,18911,Male,Middle class,Complicated,Unmarried,Family,Yes,Rangpur
+3055,23,7,3.84,5600,Female,Middle class,Single,Unmarried,Family,Yes,Sylhet
+1203,27,2,3.0,12668,Male,Middle class,Single,Married,Bachelor,No,Khulna
+1888,25,8,3.65,4800,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+2122,23,3,3.55,7700,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+3253,22,6,3.6,10000,Female,Lower Middle class,Complicated,Unmarried,Family,No,Mymensingh
+4399,27,5,3.51,24114,Female,Rich class,Single,Married,Bachelor,Yes,Barisal
+3020,23,5,2.83,3400,Female,Middle class,Single,Unmarried,Family,No,Khulna
+32,19,1,2.78,16642,Female,Middle class,Single,Unmarried,Family,Yes,Barisal
+4087,22,5,3.75,5800,Female,Lower Middle class,In a Relationship,Unmarried,Bachelor,Yes,Sylhet
+1724,21,2,3.28,8400,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+4184,23,7,3.62,18224,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+2531,26,9,3.3,12613,Female,Rich class,In a Relationship,Married,Family,Yes,Dhaka
+1755,25,8,3.0,3500,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+295,23,5,3.0,6505,Male,Lower Middle class,Single,Unmarried,Bachelor,No,Dhaka
+505,21,7,3.45,24463,Female,Rich class,In a Relationship,Married,Family,Yes,Dhaka
+889,24,11,3.45,11828,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Chittagong
+1286,27,2,3.0,12699,Female,Middle class,In a Relationship,Married,Bachelor,No,Mymensingh
+154,20,1,3.25,988,Male,Lower Middle class,Single,Unmarried,Bachelor,No,Rangpur
+65,21,4,3.5,13755,Male,Middle class,Complicated,Unmarried,Family,Yes,Khulna
+3382,20,3,3.67,10000,Male,Lower Middle class,Complicated,Unmarried,Family,Yes,Rangpur
+680,20,2,3.4,8056,Female,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+1624,21,8,3.18,4900,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+752,22,2,4.0,3396,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+4328,24,6,3.67,25816,Female,Rich class,In a Relationship,Married,Family,No,Mymensingh
+3334,24,11,3.32,3800,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+178,23,3,3.15,4501,Male,Lower Middle class,In a Relationship,Unmarried,Bachelor,No,Khulna
+3819,23,5,3.31,10917,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Rajshahi
+776,22,2,3.3,15860,Male,Middle class,In a Relationship,Unmarried,Family,Yes,Rajshahi
+444,21,2,3.89,14361,Male,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+3711,21,6,3.74,15010,Female,Middle class,Complicated,Unmarried,Bachelor,No,Chittagong
+414,22,4,3.78,14510,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Khulna
+555,24,5,3.78,25079,Female,Rich class,Single,Married,Bachelor,No,Sylhet
+4443,21,9,2.81,13578,Female,Middle class,Single,Separated,Family,No,Chittagong
+842,20,4,3.44,14741,Female,Middle class,Complicated,Unmarried,Bachelor,Yes,Chittagong
+4436,22,4,2.89,9887,Male,Lower Middle class,Single,Separated,Bachelor,No,Dhaka
+910,20,3,3.7,8898,Female,Lower Middle class,Complicated,Married,Bachelor,No,Mymensingh
+2276,21,3,3.87,20000,Female,Rich class,Single,Unmarried,Bachelor,Yes,Dhaka
+1721,21,5,3.25,5600,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+2333,22,10,2.73,5500,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Khulna
+163,26,6,3.71,18803,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Dhaka
+2697,23,4,2.72,7500,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+973,20,5,3.6,12320,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+3052,23,3,3.29,6000,Female,Middle class,Single,Unmarried,Family,No,Mymensingh
+41,24,5,3.8,26116,Female,Rich class,Complicated,Unmarried,Bachelor,Yes,Barisal
+2586,24,7,3.0,5900,Male,Lower Middle class,Single,Unmarried,Bachelor,No,Chittagong
+3954,21,5,3.78,8500,Male,Lower Middle class,Single,Unmarried,Family,Yes,Khulna
+315,20,3,3.58,29260,Female,Rich class,In a Relationship,Married,Family,Yes,Dhaka
+5,24,9,3.8,17244,Female,Middle class,Single,Unmarried,Bachelor,Yes,Chittagong
+3518,21,7,3.14,14000,Female,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1824,25,5,3.69,9600,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+960,20,5,3.98,16142,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+2399,22,2,3.04,6734,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Sylhet
+585,24,2,3.3,1964,Male,Lower Middle class,In a Relationship,Unmarried,Family,Yes,Dhaka
+3746,21,5,4.0,26589,Female,Rich class,Single,Unmarried,Bachelor,No,Rangpur
+3436,21,5,3.8,24000,Male,Rich class,Single,Unmarried,Bachelor,Yes,Chittagong
+4462,23,5,3.0,14338,Female,Middle class,Complicated,Married,Family,Yes,Barisal
+4344,28,2,3.92,16396,Male,Middle class,Complicated,Unmarried,Family,Yes,Khulna
+3805,23,8,3.2,19684,Female,Middle class,Single,Unmarried,Family,No,Khulna
+3763,22,5,3.6,14687,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Dhaka
+3148,24,7,3.12,9400,Female,Lower Middle class,Single,Unmarried,Family,No,Mymensingh
+3463,23,6,3.22,17000,Male,Middle class,Single,Unmarried,Family,Yes,Chittagong
+2721,23,7,3.13,8600,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+1306,21,2,3.77,11804,Female,Middle class,Single,Unmarried,Bachelor,No,Rangpur
+785,24,9,3.31,10180,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Khulna
+2618,23,3,3.83,5500,Female,Rich class,In a Relationship,Married,Family,No,Mymensingh
+4268,23,7,3.7,9500,Female,Lower Middle class,Complicated,Unmarried,Bachelor,Yes,Khulna
+3192,25,9,2.77,9100,Male,Middle class,Single,Unmarried,Bachelor,No,Rangpur
+2113,23,4,3.37,6800,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+176,20,2,2.9,5057,Female,Lower Middle class,In a Relationship,Unmarried,Bachelor,No,Mymensingh
+3690,20,9,3.58,29658,Female,Rich class,In a Relationship,Married,Family,Yes,Khulna
+4149,23,7,3.58,9878,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+4050,21,5,3.68,12666,Female,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1176,21,3,3.85,7215,Female,Lower Middle class,Complicated,Separated,Bachelor,Yes,Barisal
+1019,20,5,3.59,17892,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+2396,22,9,3.7,7103,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Sylhet
+3992,21,3,3.15,15500,Male,Middle class,Single,Unmarried,Family,Yes,Sylhet
+2235,20,5,3.67,4000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+4424,23,1,2.57,20304,Female,Rich class,In a Relationship,Unmarried,Family,No,Rajshahi
+33,18,3,3.12,9257,Female,Lower Middle class,Single,Unmarried,Family,Yes,Khulna
+1467,21,3,3.54,10000,Male,Middle class,Single,Unmarried,Family,Yes,Dhaka
+1768,25,2,3.13,3000,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+953,18,2,3.75,9587,Female,Lower Middle class,Single,Unmarried,Family,Yes,Khulna
+367,23,3,2.35,15037,Male,Middle class,Single,Unmarried,Family,No,Khulna
+484,23,5,3.55,26723,Female,Rich class,In a Relationship,Unmarried,Bachelor,Yes,Khulna
+2824,23,4,2.81,6800,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+2053,22,10,3.88,5300,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+1239,24,8,3.89,13340,Female,Middle class,Single,Unmarried,Bachelor,No,Rajshahi
+2518,25,6,2.99,10073,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+1033,21,2,3.5,10311,Male,Middle class,Single,Unmarried,Family,Yes,Dhaka
+3312,24,7,2.7,10000,Male,Middle class,In a Relationship,Unmarried,Bachelor,No,Chittagong
+2029,22,10,3.86,6600,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+4170,23,5,3.5,16866,Male,Middle class,Complicated,Unmarried,Family,No,Dhaka
+943,20,4,3.75,28396,Female,Rich class,Single,Married,Bachelor,No,Barisal
+1172,21,3,3.6,10801,Male,Middle class,Single,Unmarried,Bachelor,No,Rajshahi
+3560,22,5,3.45,20000,Female,Rich class,Single,Unmarried,Family,No,Dhaka
+4030,21,5,3.89,17363,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+3206,25,8,2.7,5900,Male,Middle class,Single,Unmarried,Bachelor,Yes,Chittagong
+2097,23,10,3.05,7200,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+720,20,2,2.54,5969,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+252,21,4,3.55,20477,Female,Rich class,Single,Unmarried,Bachelor,No,Dhaka
+4078,21,3,3.62,28000,Female,Rich class,Single,Unmarried,Bachelor,No,Rajshahi
+2131,23,8,3.73,8600,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+3596,19,2,3.27,12000,Male,Middle class,Single,Unmarried,Family,Yes,Dhaka
+1511,20,2,3.76,20000,Male,Lower Middle class,In a Relationship,Unmarried,Bachelor,Yes,Chittagong
+1848,25,8,3.93,4100,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+1104,22,5,3.0,14094,Female,Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+864,21,6,3.78,26712,Male,Rich class,Single,Unmarried,Bachelor,Yes,Dhaka
+691,20,2,3.39,8710,Female,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+483,25,6,3.43,10261,Male,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3760,22,5,3.0,15213,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Rajshahi
+1753,25,8,3.57,4500,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+3375,25,8,3.21,9000,Female,Lower Middle class,Complicated,Unmarried,Family,No,Rangpur
+16,23,8,3.28,16733,Male,Middle class,Single,Unmarried,Family,Yes,Dhaka
+4203,23,8,3.0,23300,Male,Rich class,Single,Married,Bachelor,Yes,Rajshahi
+3927,20,9,3.92,12000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+1758,25,8,3.03,2000,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+3514,24,6,3.87,26000,Female,Rich class,Single,Unmarried,Family,Yes,Barisal
+4281,20,5,3.45,11232,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Dhaka
+528,23,4,3.67,15570,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Barisal
+2920,23,8,3.8,6700,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+2226,20,5,3.59,4000,Male,Middle class,Single,Married,Family,Yes,Rangpur
+1905,25,6,3.48,6500,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+3263,21,2,3.65,6000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+3550,23,5,3.9,11000,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Barisal
+2322,25,6,3.58,4000,Female,Rich class,Single,Unmarried,Family,No,Chittagong
+4082,22,9,3.31,8500,Female,Lower Middle class,Single,Unmarried,Family,Yes,Chittagong
+3507,17,1,3.26,5000,Female,Lower Middle class,In a Relationship,Unmarried,Family,Yes,Rajshahi
+2512,25,5,2.81,12381,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+3651,20,8,3.89,8500,Female,Lower Middle class,Single,Unmarried,Bachelor,No,Dhaka
+3259,22,3,3.6,8000,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Khulna
+968,20,5,3.68,11267,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+834,18,4,3.88,12469,Female,Middle class,Single,Unmarried,Family,Yes,Sylhet
+1365,22,5,3.4,16660,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Rajshahi
+1930,23,3,3.23,4630,Male,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+1866,25,2,3.87,3460,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+1424,23,8,3.78,15000,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Dhaka
+537,24,5,3.45,13576,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Khulna
+1349,21,4,3.2,17860,Male,Middle class,Single,Unmarried,Family,No,Khulna
+2334,22,3,3.68,5500,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Khulna
+2070,22,6,2.51,6000,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+4334,21,4,3.47,3410,Male,Lower Middle class,Single,Unmarried,Family,No,Khulna
+287,22,8,3.75,2830,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+63,18,3,3.8,672,Male,Lower Middle class,Single,Unmarried,Family,Yes,Khulna
+2886,23,3,3.6,7200,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+3826,23,6,3.47,17982,Female,Middle class,In a Relationship,Unmarried,Family,No,Dhaka
+1678,21,4,3.18,10300,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+860,22,2,3.49,17236,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Rajshahi
+3132,24,9,2.7,5300,Female,Lower Middle class,Single,Unmarried,Family,No,Dhaka
+3025,23,6,2.89,8300,Female,Middle class,Single,Unmarried,Family,Yes,Rangpur
+2425,23,4,3.9,6879,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Rangpur
+2242,26,5,3.75,5000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+203,20,3,3.12,11895,Male,Middle class,Complicated,Unmarried,Family,No,Rajshahi
+2182,23,5,3.23,10200,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+956,20,5,3.25,3752,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+3784,23,9,3.75,8500,Female,Lower Middle class,In a Relationship,Married,Family,Yes,Dhaka
+2601,22,4,3.0,4200,Female,Middle class,In a Relationship,Married,Bachelor,Yes,Rajshahi
+2885,23,6,3.38,7600,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+1444,20,5,3.6,3000,Male,Lower Middle class,In a Relationship,Married,Family,No,Dhaka
+1648,21,5,3.48,7300,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3329,25,11,3.41,4630,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+4120,22,5,3.25,15862,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Dhaka
+1450,26,8,3.5,4500,Male,Lower Middle class,Single,Unmarried,Family,No,Chittagong
+2111,23,3,3.33,6600,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+3416,24,6,2.4,8000,Female,Lower Middle class,In a Relationship,Unmarried,Family,Yes,Chittagong
+2884,23,3,3.49,4700,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+1278,23,7,3.78,19148,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Rangpur
+278,22,2,3.55,12199,Male,Middle class,Complicated,Unmarried,Family,Yes,Khulna
+3838,23,4,3.46,25814,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Rangpur
+1367,23,7,3.48,19549,Female,Middle class,Single,Unmarried,Bachelor,No,Rajshahi
+2283,27,5,3.59,4886,Male,Middle class,Single,Unmarried,Bachelor,No,Rajshahi
+1909,25,10,3.44,9400,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+2164,23,7,2.65,13800,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+2116,23,4,3.43,7100,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+1212,21,2,3.5,22775,Male,Rich class,Single,Unmarried,Bachelor,Yes,Dhaka
+1746,25,2,3.5,7900,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+4084,22,4,3.0,8500,Female,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1707,21,2,3.11,13200,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+2948,23,8,3.59,8800,Female,Middle class,Single,Unmarried,Family,No,Barisal
+353,24,4,3.74,5505,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+3510,28,12,3.54,10000,Female,Lower Middle class,In a Relationship,Married,Family,Yes,Rangpur
+3123,23,7,3.62,4600,Female,Middle class,In a Relationship,Unmarried,Family,No,Rajshahi
+3344,22,11,3.7,7100,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+1650,21,3,3.46,7500,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+149,20,4,3.0,8479,Male,Lower Middle class,Single,Unmarried,Family,Yes,Dhaka
+2484,25,6,2.88,6013,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+1890,25,6,3.63,8300,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+3574,26,12,3.51,20000,Male,Middle class,Single,Unmarried,Family,Yes,Chittagong
+1144,23,5,3.9,2480,Female,Lower Middle class,Single,Unmarried,Bachelor,No,Barisal
+700,20,2,3.21,4746,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+1570,21,5,3.54,3100,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+4279,22,7,3.5,6500,Male,Lower Middle class,In a Relationship,Unmarried,Family,Yes,Chittagong
+2902,23,7,3.32,8400,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+2281,26,5,3.59,16000,Male,Middle class,Single,Unmarried,Bachelor,No,Khulna
+2292,24,8,3.57,10000,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Rajshahi
+2100,23,10,3.11,4200,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+1668,21,6,3.28,9300,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1117,26,10,3.0,5141,Male,Lower Middle class,Single,Unmarried,Bachelor,No,Khulna
+3575,25,11,3.44,10000,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+2799,23,4,3.68,7300,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+4112,22,6,3.4,12666,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+3825,23,4,3.45,10541,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Dhaka
+2534,26,2,3.0,12549,Female,Rich class,In a Relationship,Married,Family,Yes,Dhaka
+1130,20,2,4.0,1974,Male,Lower Middle class,Single,Unmarried,Bachelor,No,Khulna
+811,22,6,3.58,13243,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Dhaka
+1064,19,4,3.3,19780,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Khulna
+2606,22,6,4.0,8300,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Mymensingh
+161,21,2,4.0,18742,Male,Middle class,Single,Unmarried,Family,Yes,Dhaka
+876,26,6,2.8,8679,Female,Lower Middle class,In a Relationship,Unmarried,Bachelor,Yes,Rajshahi
+3093,26,8,3.55,8900,Male,Rich class,Single,Unmarried,Family,Yes,Rajshahi
+879,20,2,3.9,21828,Female,Rich class,Single,Unmarried,Family,Yes,Rajshahi
+3751,21,8,3.5,26589,Female,Rich class,In a Relationship,Married,Bachelor,No,Khulna
+3707,21,8,3.75,6558,Female,Lower Middle class,Single,Unmarried,Family,Yes,Khulna
+320,20,3,3.57,11918,Male,Middle class,In a Relationship,Unmarried,Bachelor,No,Sylhet
+1507,26,8,3.11,20000,Female,Lower Middle class,Complicated,Separated,Family,Yes,Rajshahi
+3896,20,6,3.33,7878,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Chittagong
+1567,21,4,3.51,2950,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1946,23,8,3.07,8300,Male,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+1962,23,11,3.19,8600,Male,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+251,23,4,3.44,9194,Female,Lower Middle class,In a Relationship,Unmarried,Bachelor,No,Barisal
+1750,25,2,3.54,6000,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+3744,21,4,3.17,17982,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Rangpur
+2960,23,5,3.78,8000,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+3748,21,3,3.58,26000,Female,Rich class,Single,Unmarried,Bachelor,Yes,Khulna
+1833,25,10,3.78,8100,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+475,20,2,4.0,11801,Male,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+321,26,7,3.75,8401,Female,Lower Middle class,In a Relationship,Married,Bachelor,No,Khulna
+688,20,2,3.77,2072,Female,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+2726,23,6,2.79,4600,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+2444,24,6,3.44,6700,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+4116,22,8,3.76,11164,Male,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3451,21,4,4.0,19000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Chittagong
+292,21,4,3.25,17841,Male,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+3248,23,6,3.5,10000,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Barisal
+3844,24,7,3.78,5800,Female,Lower Middle class,Single,Married,Bachelor,No,Rangpur
+2155,23,4,2.65,15600,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+3029,23,8,3.28,4900,Female,Middle class,Single,Unmarried,Family,No,Sylhet
+3183,25,5,3.59,4500,Male,Middle class,Single,Unmarried,Bachelor,No,Sylhet
+196,25,6,3.0,21406,Female,Rich class,Single,Unmarried,Bachelor,Yes,Rajshahi
+2304,22,5,3.55,6000,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Khulna
+3496,22,3,3.2,12000,Female,Middle class,Complicated,Unmarried,Family,Yes,Dhaka
+2728,23,6,2.95,5400,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+2278,23,5,3.56,30000,Female,Rich class,Single,Unmarried,Family,No,Mymensingh
+4428,22,1,3.82,19062,Female,Middle class,In a Relationship,Separated,Bachelor,Yes,Mymensingh
+1937,23,7,3.16,4000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+1759,25,8,3.04,1500,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+4039,21,5,3.59,12006,Male,Middle class,Single,Unmarried,Bachelor,No,Dhaka
+3256,22,3,4.0,11000,Female,Rich class,In a Relationship,Unmarried,Bachelor,Yes,Khulna
+2807,23,4,3.39,5900,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+4246,24,9,3.5,22387,Female,Rich class,Single,Unmarried,Bachelor,Yes,Rajshahi
+319,26,6,3.55,15161,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Khulna
+326,21,3,2.69,11005,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Dhaka
+1314,23,7,3.78,13619,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Rangpur
+3469,21,4,3.77,10000,Male,Lower Middle class,Single,Unmarried,Family,Yes,Mymensingh
+863,23,8,3.56,27134,Female,Rich class,In a Relationship,Married,Family,Yes,Dhaka
+762,20,3,3.5,18295,Female,Middle class,In a Relationship,Unmarried,Family,No,Chittagong
+4211,23,4,3.28,26589,Female,Rich class,In a Relationship,Unmarried,Bachelor,Yes,Sylhet
+2681,23,5,2.54,9000,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+3304,19,2,3.8,25000,Male,Rich class,Single,Unmarried,Family,Yes,Mymensingh
+4340,27,4,2.52,789,Female,Lower Middle class,In a Relationship,Separated,Family,Yes,Barisal
+2359,22,3,2.5,7914,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Sylhet
+3785,23,7,3.88,6500,Female,Lower Middle class,Complicated,Separated,Bachelor,No,Dhaka
+975,20,5,3.63,10178,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+3579,21,4,3.56,18000,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Sylhet
+985,20,5,3.73,15969,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+4098,22,4,3.0,14806,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Rajshahi
+778,23,4,3.98,3337,Female,Lower Middle class,In a Relationship,Unmarried,Bachelor,Yes,Mymensingh
+1013,20,4,3.7,17068,Female,Middle class,Single,Unmarried,Bachelor,Yes,Chittagong
+3133,24,5,3.41,7600,Female,Lower Middle class,Single,Unmarried,Family,Yes,Rajshahi
+4026,21,5,3.88,13140,Male,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+4206,23,6,3.66,28000,Female,Rich class,Single,Unmarried,Bachelor,Yes,Mymensingh
+598,20,4,3.93,16311,Female,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+1516,24,8,3.2,6000,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Chittagong
+1551,21,6,3.35,2150,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+4441,22,4,3.8,8532,Male,Lower Middle class,Single,Married,Bachelor,No,Rajshahi
+2064,22,0,2.39,6200,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+3450,20,4,3.9,19000,Female,Middle class,Single,Unmarried,Family,No,Chittagong
+815,21,4,3.54,14683,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Dhaka
+341,22,4,3.5,15005,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Mymensingh
+2712,23,8,3.51,4500,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+763,23,4,3.89,4252,Female,Lower Middle class,Single,Unmarried,Family,No,Barisal
+2035,22,3,3.34,8100,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+1012,20,5,4.0,10064,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+3022,23,2,3.89,3400,Female,Middle class,Single,Unmarried,Family,No,Rajshahi
+3925,20,7,3.0,19666,Male,Middle class,In a Relationship,Unmarried,Bachelor,No,Khulna
+1157,27,8,3.0,19107,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Rajshahi
+2923,23,5,3.2,6300,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+740,22,2,3.83,4112,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+3096,26,3,2.75,6400,Male,Rich class,Single,Unmarried,Family,Yes,Khulna
+1095,25,7,3.0,4052,Female,Lower Middle class,Single,Unmarried,Bachelor,No,Rangpur
+2030,22,8,3.88,6600,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+422,28,7,3.6,9531,Female,Lower Middle class,In a Relationship,Unmarried,Bachelor,No,Dhaka
+1784,25,11,3.29,11000,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+601,20,1,3.6,2348,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+401,28,5,3.0,15794,Male,Middle class,In a Relationship,Married,Bachelor,Yes,Chittagong
+586,24,5,3.56,10301,Male,Middle class,Single,Unmarried,Bachelor,No,Khulna
+508,20,2,4.0,3787,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+2096,23,4,3.03,4200,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+101,23,7,3.82,18523,Male,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+4355,23,6,3.99,645,Female,Lower Middle class,Single,Separated,Bachelor,No,Chittagong
+4311,24,9,3.68,8500,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+218,22,6,3.77,15627,Male,Middle class,Single,Married,Family,No,Dhaka
+3478,28,12,3.67,19000,Female,Middle class,Single,Married,Family,Yes,Mymensingh
+2069,22,6,2.49,7800,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+3750,21,6,2.9,28956,Female,Rich class,In a Relationship,Unmarried,Family,No,Khulna
+2221,27,8,3.87,11500,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+200,27,6,3.56,15007,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Dhaka
+2190,23,3,3.06,8600,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+3687,20,3,2.3,26000,Female,Rich class,Single,Unmarried,Bachelor,Yes,Mymensingh
+4449,21,3,3.86,15259,Female,Middle class,Single,Separated,Bachelor,Yes,Rajshahi
+1451,23,5,3.75,5000,Female,Lower Middle class,Single,Unmarried,Bachelor,No,Chittagong
+1583,21,2,3.67,3750,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+348,24,6,3.36,12553,Male,Middle class,Single,Unmarried,Family,Yes,Dhaka
+4176,23,5,3.75,19826,Male,Middle class,Single,Unmarried,Bachelor,Yes,Chittagong
+3500,20,4,3.18,15000,Female,Middle class,Complicated,Unmarried,Bachelor,Yes,Sylhet
+2358,22,10,2.77,6241,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Sylhet
+3742,21,7,3.69,10638,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Mymensingh
+1779,25,10,3.24,8500,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+4008,21,8,3.4,11895,Male,Middle class,Single,Unmarried,Family,No,Khulna
+1056,19,3,2.98,12078,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+1193,25,5,4.0,15770,Male,Middle class,Single,Married,Family,No,Khulna
+3128,24,9,2.79,5500,Female,Lower Middle class,Single,Unmarried,Family,No,Chittagong
+3960,21,8,3.93,8569,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+2749,23,3,3.08,8100,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+4319,20,9,3.6,9789,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+3726,21,6,3.0,15925,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Rangpur
+3470,21,6,3.12,3000,Female,Lower Middle class,Single,Unmarried,Bachelor,No,Barisal
+4110,22,8,3.78,16258,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Rajshahi
+3497,23,6,3.88,14000,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+2428,23,8,2.99,7160,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Rangpur
+1685,21,3,3.11,11000,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+2241,20,3,3.74,2522,Male,Middle class,Single,Unmarried,Family,Yes,Rangpur
+3473,20,4,3.21,29000,Female,Rich class,Single,Unmarried,Family,Yes,Mymensingh
+1907,25,3,3.46,5700,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+1008,20,3,2.8,1434,Female,Lower Middle class,Complicated,Unmarried,Family,No,Dhaka
+2228,23,9,3.78,14000,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Dhaka
+4361,23,8,3.66,21908,Female,Rich class,Single,Unmarried,Family,No,Mymensingh
+147,20,3,3.56,8271,Male,Lower Middle class,Single,Unmarried,Family,Yes,Dhaka
+3679,20,5,3.5,19751,Female,Middle class,Complicated,Unmarried,Family,Yes,Sylhet
+2101,23,7,3.13,6100,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+643,21,2,3.98,10212,Female,Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+769,22,2,3.97,108,Male,Lower Middle class,Single,Unmarried,Bachelor,No,Rangpur
+1359,24,3,3.0,19591,Female,Middle class,In a Relationship,Married,Bachelor,Yes,Khulna
+2547,26,6,3.65,12113,Female,Rich class,In a Relationship,Married,Family,Yes,Dhaka
+2215,24,0,3.58,7500,Female,Middle class,In a Relationship,Married,Family,Yes,Rajshahi
+1338,23,7,3.45,18672,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Sylhet
+977,20,5,3.65,11188,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+1123,27,7,3.0,15163,Male,Middle class,In a Relationship,Married,Bachelor,Yes,Khulna
+4229,24,5,3.0,19261,Female,Middle class,In a Relationship,Married,Family,No,Khulna
+2560,22,4,3.76,10879,Female,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+618,25,6,3.88,23027,Female,Rich class,In a Relationship,Separated,Bachelor,Yes,Barisal
+1207,26,3,3.0,16980,Male,Middle class,In a Relationship,Unmarried,Bachelor,No,Khulna
+1279,22,8,3.0,17339,Male,Middle class,Single,Unmarried,Bachelor,No,Rajshahi
+3155,24,8,3.31,2500,Female,Lower Middle class,Single,Unmarried,Family,No,Khulna
+2997,23,8,2.92,5300,Female,Middle class,Single,Unmarried,Family,Yes,Rajshahi
+1798,25,3,3.43,4400,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+2314,22,8,3.62,4000,Female,Rich class,In a Relationship,Married,Family,Yes,Barisal
+135,27,8,3.9,22396,Male,Rich class,Single,Unmarried,Bachelor,Yes,Chittagong
+458,21,4,3.34,16324,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Khulna
+1544,21,3,3.28,1800,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+4299,21,9,3.45,14053,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Rangpur
+3484,26,10,3.18,13000,Male,Middle class,Single,Married,Bachelor,Yes,Barisal
+3117,23,6,3.49,6000,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Sylhet
+4010,21,9,3.56,19826,Male,Middle class,Single,Unmarried,Bachelor,No,Rangpur
+2410,23,10,3.09,7862,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Rangpur
+747,22,2,3.15,622,Male,Lower Middle class,Single,Unmarried,Bachelor,No,Rajshahi
+4251,24,3,3.62,7500,Female,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+1635,21,8,3.61,6000,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3173,24,3,2.66,6000,Female,Lower Middle class,Single,Unmarried,Family,Yes,Rajshahi
+1619,21,2,3.13,4400,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+4018,21,5,3.0,13457,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+4042,21,7,3.59,10698,Male,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3935,20,2,3.0,17880,Male,Middle class,Single,Unmarried,Family,No,Dhaka
+2421,23,9,3.16,7872,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Rangpur
+2302,21,2,3.45,5000,Female,Lower Middle class,Single,Unmarried,Bachelor,No,Rajshahi
+3614,25,3,3.59,13000,Male,Middle class,Single,Unmarried,Family,No,Sylhet
+1627,21,3,3.21,5200,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+375,22,2,3.65,641,Male,Lower Middle class,Complicated,Unmarried,Family,Yes,Rangpur
+683,20,2,2.9,1946,Female,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+2982,23,9,3.01,6000,Female,Middle class,Single,Unmarried,Family,No,Rangpur
+3747,21,6,3.55,29635,Female,Rich class,Single,Unmarried,Bachelor,No,Sylhet
+3528,28,9,3.09,16000,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Dhaka
+3829,23,1,3.56,13619,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Dhaka
+1562,21,4,3.46,2700,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3394,18,3,2.5,15000,Male,Middle class,Single,Unmarried,Bachelor,No,Sylhet
+2864,23,3,2.85,3400,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+999,20,4,3.89,1875,Female,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+2153,23,3,2.85,16000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+4314,23,8,3.58,9878,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+1560,21,4,3.44,2600,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+2715,23,2,3.73,8200,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+2882,23,9,2.94,8100,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+1328,25,7,3.75,15746,Female,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+2020,22,5,3.68,5100,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+1022,20,5,2.4,25323,Female,Rich class,In a Relationship,Unmarried,Bachelor,No,Mymensingh
+1463,22,3,3.66,9000,Male,Middle class,Single,Married,Family,Yes,Sylhet
+3027,23,2,3.34,8200,Female,Middle class,Single,Unmarried,Family,No,Sylhet
+10,23,7,2.89,16211,Female,Middle class,Single,Unmarried,Bachelor,No,Barisal
+2254,20,5,3.6,3000,Female,Lower Middle class,In a Relationship,Unmarried,Bachelor,Yes,Rangpur
+3313,25,8,3.7,20000,Male,Rich class,Single,Unmarried,Family,Yes,Mymensingh
+2351,22,8,3.37,7280,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Khulna
+2418,23,11,2.83,7934,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Rangpur
+4403,26,4,3.74,30866,Female,Rich class,Single,Unmarried,Bachelor,Yes,Chittagong
+3395,19,3,3.41,13000,Female,Middle class,Complicated,Unmarried,Family,No,Sylhet
+1951,23,6,3.02,7000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+3602,23,3,3.7,15000,Male,Middle class,Single,Unmarried,Family,Yes,Chittagong
+1299,28,8,3.0,16053,Male,Middle class,Single,Married,Bachelor,Yes,Chittagong
+3074,24,5,3.26,7400,Female,Middle class,In a Relationship,Unmarried,Family,No,Mymensingh
+486,25,8,3.31,13173,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+3109,23,5,3.46,7500,Female,Middle class,In a Relationship,Unmarried,Family,No,Rajshahi
+3427,20,2,3.49,16000,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Barisal
+61,28,6,3.5,16705,Female,Middle class,In a Relationship,Married,Family,Yes,Barisal
+2590,22,4,3.54,11000,Male,Middle class,Complicated,Married,Family,Yes,Mymensingh
+2613,23,11,3.89,5300,Female,Lower Middle class,Single,Unmarried,Family,Yes,Barisal
+386,22,4,3.44,10916,Female,Middle class,Single,Married,Bachelor,Yes,Chittagong
+1027,25,7,3.48,26116,Male,Rich class,In a Relationship,Separated,Family,Yes,Dhaka
+2852,23,6,3.6,5000,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+4400,24,5,3.1,28142,Female,Rich class,Complicated,Unmarried,Family,Yes,Dhaka
+3136,24,7,3.36,4500,Female,Lower Middle class,Single,Unmarried,Family,No,Khulna
+4142,23,4,3.0,5400,Male,Lower Middle class,Single,Unmarried,Family,No,Chittagong
+745,22,2,3.66,1149,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+3797,23,2,3.75,13127,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Mymensingh
+2737,23,3,3.38,8300,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+2109,23,6,3.29,6400,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+4237,24,5,3.89,19425,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Dhaka
+3800,23,8,3.75,15213,Female,Middle class,In a Relationship,Married,Family,Yes,Khulna
+3213,25,2,2.94,4400,Male,Middle class,Single,Unmarried,Bachelor,No,Rajshahi
+3389,21,5,3.5,18000,Female,Middle class,Single,Unmarried,Family,Yes,Khulna
+2258,28,5,3.59,4866,Male,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+3083,26,6,2.77,5300,Male,Rich class,Single,Unmarried,Family,Yes,Sylhet
+1987,24,4,3.44,4400,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+4359,28,6,3.56,8121,Female,Lower Middle class,In a Relationship,Unmarried,Bachelor,No,Rajshahi
+2974,23,2,3.16,6500,Female,Middle class,Single,Unmarried,Family,No,Rangpur
+4383,23,3,2.75,11866,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Rajshahi
+3856,24,8,3.59,19036,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Dhaka
+3406,22,5,3.21,22000,Male,Rich class,Single,Unmarried,Family,Yes,Dhaka
+1706,21,2,3.1,13100,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+79,23,3,3.8,19686,Female,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+2381,22,6,2.9,6258,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Sylhet
+1896,25,10,3.57,8300,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+3411,21,4,3.32,12500,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Rajshahi
+2481,25,4,2.92,7290,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+2705,23,2,2.62,9400,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+1385,24,3,3.5,2000,Male,Lower Middle class,Single,Unmarried,Family,Yes,Mymensingh
+2695,23,9,3.15,7700,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+2804,23,9,2.81,5700,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+4290,20,9,3.82,19681,Male,Middle class,Single,Unmarried,Family,Yes,Mymensingh
+1347,27,4,3.47,25480,Female,Rich class,In a Relationship,Married,Family,Yes,Mymensingh
+1034,22,4,3.33,517,Male,Lower Middle class,Single,Unmarried,Family,Yes,Dhaka
+926,24,7,3.9,24829,Female,Rich class,Single,Unmarried,Family,No,Dhaka
+2256,21,5,3.2,6000,Female,Rich class,In a Relationship,Unmarried,Bachelor,Yes,Chittagong
+29,20,1,3.38,11143,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+360,25,4,3.7,9768,Female,Lower Middle class,In a Relationship,Unmarried,Bachelor,Yes,Chittagong
+305,18,4,3.67,21773,Male,Rich class,Single,Married,Bachelor,No,Khulna
+300,26,5,3.45,17889,Male,Middle class,In a Relationship,Unmarried,Family,No,Mymensingh
+1472,22,2,3.0,12000,Male,Lower Middle class,Complicated,Unmarried,Bachelor,No,Dhaka
+2385,22,6,3.89,7683,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Sylhet
+4454,23,10,2.68,2630,Female,Lower Middle class,In a Relationship,Married,Bachelor,No,Rajshahi
+1119,26,8,3.58,13465,Female,Middle class,In a Relationship,Married,Family,Yes,Sylhet
+268,22,3,3.95,26412,Female,Rich class,Single,Unmarried,Bachelor,Yes,Khulna
+3210,25,8,2.89,7500,Male,Middle class,Single,Unmarried,Bachelor,No,Chittagong
+3606,20,3,3.74,12000,Male,Middle class,Single,Unmarried,Family,No,Chittagong
+1689,21,5,3.7,11400,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1823,25,5,3.68,9400,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+2771,23,6,3.68,9100,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+1255,24,5,3.45,23609,Female,Rich class,Single,Unmarried,Bachelor,Yes,Dhaka
+793,24,8,3.26,28623,Female,Rich class,Single,Unmarried,Bachelor,Yes,Dhaka
+1245,21,8,3.0,12641,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+1646,21,6,3.5,7100,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+2914,23,2,3.53,6300,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+994,20,3,2.7,19527,Female,Middle class,Single,Married,Family,No,Chittagong
+405,22,5,3.4,19511,Female,Middle class,Single,Separated,Bachelor,No,Khulna
+1760,25,11,3.05,1000,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+4012,21,4,3.0,12865,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Khulna
+4213,24,6,3.0,9500,Female,Lower Middle class,In a Relationship,Married,Bachelor,Yes,Chittagong
+3694,20,2,2.69,25000,Female,Rich class,In a Relationship,Married,Bachelor,Yes,Mymensingh
+2591,22,4,4.0,9000,Female,Lower Middle class,In a Relationship,Separated,Bachelor,Yes,Khulna
+3920,20,2,3.26,11164,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+1232,24,4,3.29,15289,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+2806,23,3,3.55,6200,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+3836,23,2,3.45,25896,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Sylhet
+143,20,4,3.42,14974,Male,Middle class,Single,Unmarried,Family,Yes,Barisal
+1537,21,13,3.2,1400,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3448,19,2,2.4,5000,Male,Lower Middle class,In a Relationship,Unmarried,Family,No,Chittagong
+2036,22,5,3.37,7500,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+1355,24,4,3.0,14466,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+4257,22,4,3.42,7000,Male,Lower Middle class,Single,Unmarried,Family,Yes,Rajshahi
+1288,27,8,3.56,22250,Female,Rich class,Single,Unmarried,Bachelor,Yes,Mymensingh
+3371,24,7,3.38,16000,Male,Middle class,Single,Unmarried,Family,Yes,Sylhet
+1111,24,9,3.78,16350,Female,Middle class,Single,Unmarried,Bachelor,No,Chittagong
+3697,20,7,3.9,25000,Female,Rich class,In a Relationship,Unmarried,Bachelor,Yes,Rajshahi
+1214,23,2,3.0,14936,Male,Middle class,Single,Married,Bachelor,No,Chittagong
+1295,27,2,3.0,17880,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Khulna
+4364,21,7,3.68,18603,Male,Middle class,Single,Married,Family,Yes,Rajshahi
+2470,25,11,3.08,8600,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+4341,28,3,3.19,11946,Female,Middle class,Single,Unmarried,Bachelor,No,Khulna
+1956,23,9,3.13,6700,Male,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+258,23,5,3.65,14958,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Sylhet
+3506,18,2,3.98,13000,Female,Middle class,Complicated,Unmarried,Bachelor,Yes,Dhaka
+2387,22,2,3.62,7574,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Sylhet
+1383,22,5,3.76,10000,Female,Lower Middle class,In a Relationship,Unmarried,Bachelor,No,Rangpur
+2523,25,2,3.64,11159,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+4402,23,2,3.44,18027,Male,Middle class,Complicated,Married,Bachelor,No,Chittagong
+4323,20,7,3.8,16866,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Khulna
+2913,23,9,3.79,5100,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+2087,23,2,2.85,9100,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+485,24,5,3.56,11232,Female,Middle class,Single,Married,Bachelor,Yes,Khulna
+4280,21,4,3.4,9899,Male,Lower Middle class,Complicated,Unmarried,Family,No,Dhaka
+1445,21,5,3.2,6000,Female,Lower Middle class,Single,Unmarried,Bachelor,No,Dhaka
+757,20,3,3.58,16884,Female,Middle class,Single,Unmarried,Family,No,Chittagong
+3743,21,2,2.56,19751,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Chittagong
+166,17,1,3.33,9621,Female,Lower Middle class,Complicated,Unmarried,Bachelor,Yes,Rangpur
+3177,25,4,3.09,8500,Male,Middle class,Single,Unmarried,Bachelor,No,Rajshahi
+1100,20,6,3.78,16457,Female,Middle class,Single,Unmarried,Bachelor,No,Rajshahi
+3157,24,7,3.75,5500,Female,Lower Middle class,Single,Unmarried,Family,No,Rajshahi
+1469,21,6,3.65,10000,Female,Middle class,Single,Unmarried,Family,Yes,Khulna
+1419,22,7,3.48,12000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1701,21,4,3.5,12600,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3969,21,8,3.21,9896,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3443,26,12,3.51,26000,Male,Middle class,Single,Unmarried,Family,Yes,Chittagong
+3498,24,5,3.17,7900,Female,Lower Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+808,21,5,2.68,17502,Female,Middle class,In a Relationship,Married,Family,No,Barisal
+3153,24,8,3.58,5300,Female,Lower Middle class,Single,Unmarried,Family,Yes,Khulna
+3393,19,3,3.87,10500,Female,Lower Middle class,In a Relationship,Unmarried,Bachelor,Yes,Chittagong
+40,23,4,3.7,1356,Female,Lower Middle class,In a Relationship,Unmarried,Family,No,Sylhet
+1446,23,5,3.5,6000,Female,Rich class,In a Relationship,Unmarried,Family,No,Dhaka
+1682,21,2,3.14,10700,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1992,24,4,3.49,4650,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+1933,23,9,3.2,5700,Male,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+4244,24,9,3.47,25896,Female,Rich class,Single,Married,Bachelor,No,Chittagong
+591,23,10,3.89,17666,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+2692,23,7,2.53,8900,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+3343,22,11,3.49,4500,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+2227,21,3,3.6,12000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+2899,23,9,3.06,5100,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+2071,22,10,2.53,4500,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+62,23,3,2.8,9003,Female,Lower Middle class,Single,Unmarried,Family,Yes,Dhaka
+2690,23,9,2.83,5200,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+4201,23,1,4.0,13050,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Chittagong
+432,20,4,3.3,909,Male,Lower Middle class,Single,Unmarried,Bachelor,No,Sylhet
+837,24,3,3.31,5590,Female,Lower Middle class,Single,Unmarried,Family,Yes,Rangpur
+2279,21,4,3.57,5000,Male,Lower Middle class,Single,Unmarried,Family,Yes,Rangpur
+2654,23,7,2.99,7900,Male,Rich class,Single,Unmarried,Bachelor,Yes,Barisal
+4260,22,8,3.48,13619,Female,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+3889,20,7,3.64,6598,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+4437,22,8,3.2,8741,Female,Lower Middle class,Complicated,Married,Bachelor,Yes,Sylhet
+3191,25,4,3.29,8500,Male,Middle class,Single,Unmarried,Bachelor,Yes,Chittagong
+998,20,5,3.14,10383,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+933,20,3,3.75,24868,Female,Rich class,Single,Unmarried,Bachelor,No,Rangpur
+927,20,4,3.6,22367,Female,Rich class,Complicated,Unmarried,Bachelor,Yes,Rajshahi
+3828,23,8,3.5,11302,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Dhaka
+4153,23,6,3.5,7100,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+915,19,3,3.7,7303,Female,Lower Middle class,In a Relationship,Unmarried,Family,No,Khulna
+2051,22,2,3.82,7100,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+1345,21,3,3.26,13007,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+349,23,5,3.68,7752,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+4215,24,5,3.82,8058,Female,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+3146,24,4,3.21,4800,Female,Lower Middle class,Single,Unmarried,Family,No,Rangpur
+1447,21,4,3.2,6000,Female,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+4379,28,7,2.87,14540,Male,Middle class,Single,Unmarried,Family,Yes,Sylhet
+1161,26,4,3.0,27081,Male,Rich class,Single,Married,Bachelor,Yes,Khulna
+2054,22,6,3.91,4700,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+1327,27,4,3.75,19787,Female,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+2666,23,3,3.65,5900,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+1448,21,6,3.2,4000,Female,Middle class,Single,Married,Bachelor,Yes,Rajshahi
+1631,21,2,3.65,5600,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1566,21,2,3.5,2900,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1674,21,5,3.22,9900,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1030,23,3,3.2,10850,Male,Middle class,Single,Separated,Bachelor,Yes,Khulna
+1200,21,2,3.47,26841,Male,Rich class,Single,Unmarried,Bachelor,Yes,Dhaka
+2293,23,7,3.77,10000,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Rajshahi
+3999,21,9,3.33,18436,Male,Middle class,In a Relationship,Unmarried,Family,Yes,Rajshahi
+4249,22,4,3.7,13442,Female,Middle class,Single,Unmarried,Family,Yes,Khulna
+2275,23,6,3.45,13000,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Sylhet
+594,20,2,3.2,15185,Male,Middle class,Single,Married,Bachelor,Yes,Khulna
+1324,25,5,3.0,16094,Male,Middle class,Single,Unmarried,Family,Yes,Rajshahi
+3005,23,4,2.92,7400,Female,Middle class,Single,Unmarried,Family,No,Khulna
+2559,22,7,3.47,10041,Male,Middle class,Single,Unmarried,Family,Yes,Rajshahi
+1536,21,12,3.19,1350,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+4222,24,3,3.82,13453,Female,Middle class,Single,Unmarried,Family,Yes,Mymensingh
+1489,21,2,3.0,11000,Male,Rich class,In a Relationship,Separated,Bachelor,Yes,Dhaka
+3449,21,4,3.56,18000,Female,Middle class,In a Relationship,Unmarried,Family,No,Sylhet
+2106,23,11,3.23,8300,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+4429,27,10,3.28,3422,Male,Lower Middle class,Complicated,Unmarried,Family,Yes,Rajshahi
+2301,22,5,3.45,2000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Chittagong
+559,22,5,3.67,18887,Female,Middle class,In a Relationship,Separated,Bachelor,Yes,Khulna
+773,26,5,3.75,22685,Female,Rich class,Single,Unmarried,Family,No,Rangpur
+2062,22,0,2.35,7600,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+2719,23,7,3.52,9100,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+1838,25,5,3.83,7100,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+1989,24,5,3.46,4500,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+1112,21,5,3.5,29231,Female,Rich class,Single,Unmarried,Family,No,Chittagong
+4370,26,11,3.4,28146,Male,Rich class,Single,Unmarried,Bachelor,No,Barisal
+1182,20,9,4.0,26419,Female,Rich class,Single,Unmarried,Bachelor,Yes,Mymensingh
+1836,25,9,3.81,7100,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+4108,22,5,3.58,15213,Female,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+1955,23,10,3.12,5600,Male,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+399,24,4,3.35,10367,Female,Middle class,In a Relationship,Unmarried,Family,No,Khulna
+2090,23,6,2.91,9000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+304,26,6,3.47,26797,Male,Rich class,Single,Married,Bachelor,No,Rangpur
+76,23,3,4.0,17075,Male,Middle class,Single,Unmarried,Family,No,Chittagong
+1692,21,6,3.4,11700,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+930,18,3,3.46,3860,Female,Lower Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+2509,25,9,2.72,6300,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+2828,23,3,3.78,7200,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+2222,26,6,3.0,12000,Male,Middle class,Single,Unmarried,Family,Yes,Sylhet
+3413,22,5,3.11,3000,Female,Rich class,Single,Unmarried,Family,Yes,Rajshahi
+4144,23,5,3.84,9856,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+337,21,4,3.6,16388,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Chittagong
+3396,25,8,3.49,5600,Male,Lower Middle class,Single,Unmarried,Bachelor,No,Dhaka
+1738,25,4,3.42,9200,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+3582,26,10,3.9,14500,Female,Middle class,Complicated,Married,Bachelor,Yes,Chittagong
+3387,25,6,3.4,25000,Female,Rich class,In a Relationship,Unmarried,Bachelor,No,Rangpur
+117,20,3,3.7,12684,Female,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+4219,24,4,3.13,8965,Female,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+3335,24,11,3.35,3950,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+3878,20,4,3.0,5800,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+3330,23,11,3.12,5600,Male,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+2614,23,6,2.59,4900,Female,Lower Middle class,In a Relationship,Married,Family,No,Rajshahi
+4321,20,5,3.98,18126,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Sylhet
+1839,25,3,3.84,5300,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+2968,23,8,3.16,4200,Female,Middle class,Single,Unmarried,Family,Yes,Mymensingh
+1464,22,4,3.65,10000,Female,Rich class,Single,Unmarried,Bachelor,Yes,Barisal
+4348,21,2,2.73,18035,Male,Middle class,Single,Unmarried,Bachelor,No,Sylhet
+1816,25,7,3.61,8000,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+790,25,11,3.92,23319,Male,Rich class,Complicated,Separated,Bachelor,Yes,Sylhet
+2809,23,4,2.97,4000,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+1335,24,8,3.34,2728,Female,Lower Middle class,In a Relationship,Unmarried,Bachelor,No,Mymensingh
+3070,23,3,3.65,5900,Female,Middle class,Single,Unmarried,Family,Yes,Barisal
+44,19,2,3.5,11720,Male,Middle class,Complicated,Unmarried,Family,Yes,Chittagong
+4147,23,6,3.97,7859,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+4235,24,5,3.56,17141,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Sylhet
+788,24,8,3.45,14867,Male,Middle class,Single,Unmarried,Family,No,Barisal
+1066,23,3,3.89,10494,Female,Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+1647,21,8,3.49,7200,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3310,22,7,3.78,13000,Female,Middle class,Complicated,Unmarried,Family,No,Khulna
+1361,22,4,3.47,27067,Female,Rich class,In a Relationship,Married,Bachelor,Yes,Dhaka
+15,22,8,3.66,16357,Female,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+4411,28,1,3.54,13925,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Mymensingh
+2757,23,2,3.49,5500,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+2271,21,4,3.92,12000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+920,20,5,3.9,11501,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Rajshahi
+2838,23,8,3.72,6000,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+3257,21,2,3.0,7000,Male,Middle class,Single,Unmarried,Bachelor,No,Rangpur
+4307,18,5,3.45,17982,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Mymensingh
+542,23,4,3.67,19751,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+3908,20,6,3.59,19411,Male,Middle class,Single,Unmarried,Bachelor,No,Khulna
+755,20,3,3.21,11490,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Rajshahi
+2382,22,6,3.69,7010,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Sylhet
+3640,21,5,3.58,18000,Female,Middle class,Single,Unmarried,Family,No,Rangpur
+3973,21,6,3.61,6598,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+2694,23,9,3.76,7500,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+1125,28,3,3.0,14271,Female,Middle class,Single,Unmarried,Family,No,Khulna
+600,17,2,3.5,6474,Male,Lower Middle class,In a Relationship,Unmarried,Bachelor,No,Chittagong
+871,22,4,4.0,29123,Male,Rich class,In a Relationship,Married,Bachelor,Yes,Rajshahi
+631,24,7,3.67,18496,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Rajshahi
+4006,21,8,3.46,19576,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+1091,26,5,3.0,11991,Female,Middle class,In a Relationship,Unmarried,Family,No,Khulna
+4080,22,4,3.42,7000,Female,Lower Middle class,Single,Unmarried,Family,Yes,Rajshahi
+2942,23,4,3.82,6500,Female,Middle class,Single,Unmarried,Family,No,Rangpur
+716,20,2,4.0,113,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+238,25,9,3.3,19698,Male,Middle class,Single,Separated,Bachelor,No,Dhaka
+2491,25,10,3.85,7550,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+2103,23,5,3.17,7700,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+2230,20,4,3.6,4000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+2744,23,3,2.72,7600,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+4444,24,11,3.68,11047,Male,Middle class,Complicated,Separated,Family,No,Mymensingh
+1808,25,7,3.53,6400,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+1669,21,6,3.27,9400,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1503,20,5,3.7,5000,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+2842,23,5,2.94,4100,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+2373,22,4,3.18,6305,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Sylhet
+207,20,2,2.3,22597,Female,Rich class,Single,Unmarried,Bachelor,Yes,Dhaka
+707,20,2,3.09,7984,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+2935,23,9,3.19,4000,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+3417,25,5,2.33,12700,Female,Middle class,Single,Unmarried,Family,No,Chittagong
+4386,25,2,3.85,30301,Male,Rich class,Single,Separated,Bachelor,No,Barisal
+309,26,6,3.3,20081,Male,Rich class,Single,Unmarried,Bachelor,No,Dhaka
+568,25,5,3.78,17769,Male,Middle class,Single,Married,Bachelor,No,Rajshahi
+197,26,8,3.49,12139,Male,Middle class,Complicated,Unmarried,Family,No,Khulna
+1484,25,8,3.7,5000,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Khulna
+1842,25,3,3.87,7600,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+289,23,5,3.42,15471,Female,Middle class,Single,Unmarried,Family,No,Mymensingh
+4425,27,8,3.48,4680,Female,Lower Middle class,Complicated,Married,Family,Yes,Rajshahi
+1485,24,7,3.6,8000,Male,Middle class,Single,Unmarried,Family,No,Dhaka
+2357,22,6,2.62,6788,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Sylhet
+2642,23,10,2.64,9500,Male,Middle class,Single,Unmarried,Family,No,Rangpur
+626,21,8,3.89,10130,Male,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+4293,24,4,3.89,17012,Male,Middle class,Single,Unmarried,Family,No,Sylhet
+2527,26,5,3.12,11000,Female,Rich class,In a Relationship,Married,Family,Yes,Barisal
+2282,20,2,4.0,13500,Male,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3667,20,5,3.76,13453,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Rangpur
+3246,21,5,3.79,20000,Female,Middle class,Single,Unmarried,Family,No,Rajshahi
+3710,21,6,3.55,9685,Female,Lower Middle class,Single,Unmarried,Bachelor,No,Barisal
+1515,20,5,3.75,6000,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Chittagong
+3103,23,7,3.49,7500,Female,Middle class,In a Relationship,Unmarried,Family,No,Mymensingh
+1196,24,6,3.2,12711,Female,Middle class,In a Relationship,Married,Family,Yes,Mymensingh
+899,24,5,3.6,17706,Female,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+4421,21,5,3.29,20505,Male,Rich class,Single,Married,Bachelor,No,Rajshahi
+1234,24,6,3.76,11275,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Chittagong
+1357,22,7,3.35,16344,Male,Middle class,In a Relationship,Unmarried,Bachelor,No,Khulna
+2406,23,6,3.44,7557,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Rangpur
+3982,21,9,3.43,9896,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+2711,23,8,3.89,6400,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+3185,25,5,2.65,4400,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+604,26,7,3.88,16136,Male,Middle class,Single,Unmarried,Family,Yes,Mymensingh
+1219,22,6,3.4,18204,Male,Middle class,Single,Unmarried,Family,No,Dhaka
+1982,24,8,3.39,4150,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+2274,21,4,3.92,10000,Male,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1254,24,8,3.77,13358,Male,Middle class,Single,Unmarried,Bachelor,No,Sylhet
+3060,23,5,3.48,3400,Female,Middle class,Single,Unmarried,Family,No,Mymensingh
+3837,23,4,3.76,26134,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Dhaka
+1582,21,2,3.66,3700,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1267,22,5,3.4,17552,Female,Middle class,In a Relationship,Unmarried,Family,No,Khulna
+3989,21,5,3.5,9859,Male,Lower Middle class,In a Relationship,Unmarried,Bachelor,No,Chittagong
+428,24,3,3.7,20995,Female,Rich class,Complicated,Unmarried,Family,No,Dhaka
+2866,21,5,3.7,7000,Male,Lower Middle class,Single,Unmarried,Family,No,Rangpur
+152,22,4,3.2,5982,Male,Lower Middle class,Single,Unmarried,Family,Yes,Dhaka
+1659,21,2,3.37,8400,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3841,23,9,3.56,29635,Female,Rich class,Single,Unmarried,Family,No,Rajshahi
+1488,21,8,4.0,11000,Female,Middle class,In a Relationship,Unmarried,Family,No,Khulna
+2368,22,8,3.78,7405,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Sylhet
+4406,22,1,2.73,2385,Female,Lower Middle class,Single,Unmarried,Bachelor,No,Dhaka
+1371,26,6,3.0,6750,Female,Lower Middle class,In a Relationship,Separated,Family,No,Rajshahi
+3480,20,6,3.26,8000,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+3444,25,11,3.44,28090,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+4187,23,9,3.78,15415,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Dhaka
+13,25,8,3.26,17971,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+4157,23,4,3.37,6889,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3884,20,5,3.1,5896,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+3420,18,4,2.66,15000,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Barisal
+1149,28,9,3.7,19476,Female,Middle class,In a Relationship,Separated,Family,No,Dhaka
+850,23,8,3.57,17184,Male,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+727,20,2,2.75,6803,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+2761,23,7,3.6,9000,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+4145,23,7,3.88,9856,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+1963,23,6,3.2,8900,Male,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+2435,24,6,3.56,7275,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+1634,21,3,3.62,5900,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+4171,23,2,3.75,13222,Male,Middle class,Single,Unmarried,Bachelor,No,Khulna
+3402,21,4,3.5,18000,Male,Middle class,Single,Unmarried,Family,Yes,Dhaka
+1040,21,4,3.15,23292,Female,Rich class,In a Relationship,Unmarried,Family,No,Chittagong
+2033,22,4,3.28,4400,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+1911,25,9,3.42,3460,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+1242,27,2,3.0,15091,Male,Middle class,Single,Married,Bachelor,Yes,Khulna
+3053,23,9,3.25,5900,Female,Middle class,Single,Unmarried,Family,No,Mymensingh
+20,24,7,3.25,13222,Female,Middle class,Single,Unmarried,Family,Yes,Khulna
+3995,21,7,3.56,16095,Male,Middle class,Single,Married,Bachelor,Yes,Khulna
+0,22,8,3.43,10113,Female,Middle class,Single,Unmarried,Bachelor,Yes,Chittagong
+1384,24,8,3.67,12000,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Chittagong
+2961,23,3,2.58,6800,Female,Middle class,Single,Unmarried,Family,No,Rangpur
+3623,21,4,3.68,12000,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Chittagong
+2171,23,3,3.21,12400,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+1000,20,5,3.16,11853,Female,Middle class,Single,Unmarried,Bachelor,No,Rajshahi
+2813,23,3,3.64,4300,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+183,19,0,3.67,12026,Male,Middle class,Single,Unmarried,Family,Yes,Dhaka
+748,22,2,2.7,4092,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+3345,22,11,3.79,5200,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+2467,25,9,3.12,7800,Female,Middle class,Single,Unmarried,Family,Yes,Dhaka
+177,20,2,3.94,16484,Male,Middle class,Single,Unmarried,Family,Yes,Rajshahi
+2184,23,6,3.0,9800,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+499,26,8,3.78,14159,Male,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Chittagong
+2050,22,10,3.79,5200,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+3972,21,4,3.63,9856,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+1010,19,3,3.5,21784,Female,Rich class,Single,Unmarried,Bachelor,No,Rajshahi
+3699,20,6,3.45,25000,Female,Rich class,Single,Unmarried,Bachelor,Yes,Khulna
+4186,23,8,3.87,18672,Male,Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+221,22,5,3.5,19656,Male,Middle class,Single,Married,Bachelor,Yes,Mymensingh
+4174,23,5,3.55,11895,Male,Middle class,In a Relationship,Unmarried,Family,Yes,Khulna
+3709,21,7,3.75,8955,Female,Lower Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+3794,23,6,3.2,15213,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Barisal
+3458,22,4,3.98,7800,Female,Lower Middle class,In a Relationship,Unmarried,Bachelor,Yes,Rajshahi
+1577,21,5,3.61,3450,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+2587,22,5,3.42,5200,Female,Rich class,Single,Unmarried,Family,Yes,Dhaka
+1986,24,3,3.43,4350,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Mymensingh
+1292,22,3,3.5,18631,Male,Middle class,In a Relationship,Unmarried,Bachelor,No,Khulna
+4409,24,10,2.78,23097,Male,Rich class,Single,Separated,Family,Yes,Chittagong
+1664,21,5,3.32,8900,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+4238,24,2,3.92,18772,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Chittagong
+709,20,2,3.12,6567,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rajshahi
+2124,23,3,3.59,7900,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+2424,23,3,3.81,6190,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Rangpur
+1243,21,2,3.99,11597,Male,Middle class,Single,Unmarried,Bachelor,No,Khulna
+2561,27,7,3.47,12030,Female,Middle class,Single,Unmarried,Bachelor,No,Dhaka
+2965,23,4,3.35,7700,Female,Middle class,Single,Unmarried,Family,Yes,Khulna
+2290,24,8,3.65,10000,Female,Middle class,Single,Unmarried,Bachelor,No,Barisal
+1281,25,11,3.78,13674,Male,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+259,22,6,3.65,17208,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Barisal
+567,26,5,3.67,15087,Male,Middle class,In a Relationship,Married,Bachelor,Yes,Khulna
+830,24,4,3.4,21349,Female,Rich class,Single,Unmarried,Family,No,Mymensingh
+928,20,4,3.3,13993,Female,Middle class,In a Relationship,Unmarried,Family,No,Dhaka
+3032,23,8,3.6,8900,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+2156,23,4,2.55,15400,Male,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+997,20,4,3.13,13710,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Khulna
+3325,25,11,3.8,5900,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+47,19,5,2.5,26279,Female,Rich class,In a Relationship,Unmarried,Family,Yes,Dhaka
+1217,22,3,2.8,17827,Male,Middle class,Single,Unmarried,Bachelor,No,Dhaka
+1131,24,10,3.0,27818,Male,Rich class,Single,Unmarried,Family,Yes,Dhaka
+549,24,4,3.4,17932,Male,Middle class,Single,Unmarried,Bachelor,No,Sylhet
+81,25,5,2.6,18956,Female,Middle class,In a Relationship,Unmarried,Family,Yes,Khulna
+3758,22,5,4.0,10000,Female,Lower Middle class,In a Relationship,Unmarried,Bachelor,Yes,Mymensingh
+1642,21,2,3.54,6700,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+582,22,4,3.78,10762,Female,Middle class,Single,Unmarried,Bachelor,Yes,Barisal
+4312,24,4,3.84,9856,Female,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1226,20,2,3.56,13446,Male,Middle class,Single,Unmarried,Bachelor,No,Khulna
+4384,22,9,2.65,28585,Female,Rich class,Single,Unmarried,Family,No,Sylhet
+3912,20,9,3.0,17584,Male,Middle class,In a Relationship,Married,Bachelor,Yes,Chittagong
+1854,25,8,3.99,4100,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+1366,21,5,3.39,15623,Female,Middle class,In a Relationship,Unmarried,Bachelor,No,Mymensingh
+3311,21,5,3.88,8000,Male,Lower Middle class,In a Relationship,Unmarried,Bachelor,Yes,Chittagong
+241,23,7,3.05,20358,Female,Rich class,In a Relationship,Married,Family,Yes,Dhaka
+3100,26,6,2.54,7900,Male,Rich class,Single,Unmarried,Family,Yes,Khulna
+2056,22,5,3.97,4600,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+195,20,3,2.9,11307,Female,Middle class,In a Relationship,Unmarried,Bachelor,Yes,Dhaka
+3693,20,9,2.5,26000,Female,Rich class,In a Relationship,Married,Family,Yes,Mymensingh
+1688,21,2,3.8,11300,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+1102,23,6,3.25,21428,Female,Rich class,In a Relationship,Unmarried,Bachelor,No,Dhaka
+2630,21,2,3.67,7900,Female,Middle class,Single,Unmarried,Bachelor,Yes,Sylhet
+2585,21,2,3.56,7900,Male,Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+3798,23,2,3.75,19036,Female,Middle class,In a Relationship,Unmarried,Family,No,Chittagong
+1090,23,7,3.75,4366,Female,Lower Middle class,In a Relationship,Married,Family,Yes,Khulna
+1598,21,6,3.82,4500,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+3094,26,2,3.12,7400,Male,Rich class,Single,Unmarried,Family,Yes,Chittagong
+3677,20,8,3.67,18981,Female,Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+2044,22,7,3.61,5300,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Rangpur
+1184,23,4,3.78,15145,Female,Middle class,Single,Unmarried,Family,No,Khulna
+4418,22,7,3.5,26119,Female,Rich class,In a Relationship,Separated,Bachelor,Yes,Sylhet
+1323,24,8,3.89,103,Female,Lower Middle class,Single,Unmarried,Bachelor,No,Khulna
+1687,21,5,3.9,11200,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Dhaka
+2520,25,3,3.05,11607,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+1523,23,0,2.98,23000,Female,Rich class,In a Relationship,Married,Family,Yes,Dhaka
+1356,24,5,3.47,28761,Male,Rich class,Single,Unmarried,Bachelor,No,Sylhet
+3961,21,4,3.95,9875,Male,Lower Middle class,Single,Unmarried,Bachelor,Yes,Khulna
+351,26,8,3.82,17412,Male,Middle class,Single,Unmarried,Family,Yes,Dhaka
+1926,25,4,3.27,3460,Female,Middle class,In a Relationship,Married,Family,Yes,Dhaka
+2878,23,6,3.61,7200,Female,Middle class,Single,Unmarried,Family,No,Dhaka
+4342,24,8,2.65,10971,Female,Middle class,Single,Unmarried,Family,Yes,Rangpur

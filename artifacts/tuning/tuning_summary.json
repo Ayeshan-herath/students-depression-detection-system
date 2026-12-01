@@ -1,0 +1,126 @@
+{
+  "final_model": "RandomForestClassifier",
+  "final_params": {
+    "model": "RandomForestClassifier(class_weight='balanced', n_estimators=150, n_jobs=1,\n                       random_state=42)",
+    "model__max_depth": "None",
+    "model__max_features": "0.75",
+    "model__min_samples_leaf": "5"
+  },
+  "threshold": 0.475,
+  "threshold_rule": "Maximize OOF F1; ties closest to 0.5 then higher threshold",
+  "nested_comparison": [
+    {
+      "method": "Milestone 3 random forest",
+      "n": 3571,
+      "positive": 961,
+      "f1": 0.5409015025041736,
+      "precision": 0.4515679442508711,
+      "recall": 0.6742976066597295,
+      "average_precision": 0.5032080320201975,
+      "roc_auc": 0.7533715279023686,
+      "tn": 1823,
+      "fp": 787,
+      "fn": 313,
+      "tp": 648
+    },
+    {
+      "method": "Nested search: default threshold",
+      "n": 3571,
+      "positive": 961,
+      "f1": 0.5299145299145299,
+      "precision": 0.43516042780748665,
+      "recall": 0.6774193548387096,
+      "average_precision": 0.49823555160967326,
+      "roc_auc": 0.7483843059392954,
+      "tn": 1765,
+      "fp": 845,
+      "fn": 310,
+      "tp": 651
+    },
+    {
+      "method": "Nested search: tuned threshold",
+      "n": 3571,
+      "positive": 961,
+      "f1": 0.5226537216828478,
+      "precision": 0.42753143613500993,
+      "recall": 0.6722164412070759,
+      "average_precision": 0.49823555160967326,
+      "roc_auc": 0.7483843059392954,
+      "tn": 1745,
+      "fp": 865,
+      "fn": 315,
+      "tp": 646
+    }
+  ],
+  "outer_selections": [
+    {
+      "fold": 1,
+      "threshold": 0.5,
+      "params": {
+        "model": "RandomForestClassifier(class_weight='balanced', n_estimators=150, n_jobs=1,\n                       random_state=42)",
+        "model__max_depth": "None",
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": "15"
+      }
+    },
+    {
+      "fold": 2,
+      "threshold": 0.5,
+      "params": {
+        "model": "RandomForestClassifier(class_weight='balanced', n_estimators=150, n_jobs=1,\n                       random_state=42)",
+        "model__max_depth": "None",
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": "5"
+      }
+    },
+    {
+      "fold": 3,
+      "threshold": 0.475,
+      "params": {
+        "model": "RandomForestClassifier(class_weight='balanced', n_estimators=150, n_jobs=1,\n                       random_state=42)",
+        "model__max_depth": "8",
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": "5"
+      }
+    },
+    {
+      "fold": 4,
+      "threshold": 0.5,
+      "params": {
+        "model": "RandomForestClassifier(class_weight='balanced', n_estimators=150, n_jobs=1,\n                       random_state=42)",
+        "model__max_depth": "None",
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": "5"
+      }
+    },
+    {
+      "fold": 5,
+      "threshold": 0.525,
+      "params": {
+        "model": "RandomForestClassifier(class_weight='balanced', n_estimators=150, n_jobs=1,\n                       random_state=42)",
+        "model__max_depth": "None",
+        "model__max_features": "0.75",
+        "model__min_samples_leaf": "5"
+      }
+    }
+  ],
+  "training_rows": 3571,
+  "holdout_evaluated": false,
+  "include_health": false,
+  "retain_milestone3_baseline": true,
+  "dataset_sha256": "563cf3a1890312822244bd4a6f12c2d78318cb7036e063b3d0c97a358c690556",
+  "versions": {
+    "python": "3.14.4",
+    "sklearn": "1.9.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0"
+  },
+  "limitations": [
+    "Training data and original holdout were previously explored.",
+    "Nested OOF evaluates the tuning procedure, not the specific final fitted model.",
+    "Final threshold table reuses training labels for selection and is optimistic.",
+    "Subgroup summaries are exploratory, not a fairness certification.",
+    "Dataset provenance, target definition and Health_condition remain unresolved."
+  ]
+}

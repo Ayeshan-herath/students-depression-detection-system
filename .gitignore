@@ -1,14 +1,21 @@
+# Local environments, caches and temporary files
 .venv/
+venv/
+node_modules/
 __pycache__/
+*.py[cod]
 .ipynb_checkpoints/
-artifacts/
+/tmp/
+.pytest_cache/
 
-# Local data and archives (download the source dataset separately).
-/Student Depression Detection Dataset/
-*.zip
+# Local credentials and tool settings
 .env
 .env.*
-
-# This repository snapshot ends at Milestone 3.
-/src/tuning.py
-/notebooks/04_model_tuning.ipynb
+!.env.example
+.aws/
+.codex/
+.agents/
+*.pem
+*.key
+*.p12
+*.pfx
